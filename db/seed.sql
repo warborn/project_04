@@ -1,0 +1,4 @@
+-- Generated order history lives in backend/src/seed.ts
+-- (staff, menu, prototipo 4A today/yesterday, plus ~28 more days).
+--
+--   cd backend && npm run db:reset
