@@ -1,0 +1,323 @@
+{
+  "kitVersion": "1.1.0",
+  "manifestVersion": 1,
+  "createdAt": "2026-08-28T16:18:37.986Z",
+  "updatedAt": "2026-08-28T16:18:37.986Z",
+  "selection": {
+    "stack": null,
+    "modules": [
+      "openspec"
+    ],
+    "tools": [
+      "cursor",
+      "claude",
+      "codex"
+    ]
+  },
+  "tokens": {
+    "PROJECT_DESCRIPTION": "Panel de ventas para un café de barrio",
+    "PROJECT_STACK": "Vite + React + Express + PostgreSQL 17",
+    "PROJECT_LANGUAGES": "TypeScript",
+    "PROJECT_VERSION": "0.1.0",
+    "MAINTAINERS": "",
+    "BASE_BRANCH": "feat/bitacora-ventas",
+    "TODAY": "2026-08-28",
+    "MEMORY_ROOT": ".context",
+    "ADR_MODE": "folder",
+    "HUB": "architecture",
+    "PACKAGE_MANAGER": "npm",
+    "NODE_VERSION": ">=20",
+    "PROJECT_NAME": "Intenso Café",
+    "PROJECT_SLUG": "intenso-cafe"
+  },
+  "files": {
+    "ARCHITECTURE.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "8c11f25baa0095958267ea039b548d9b4fcdc2dad2270be9d10d4750a365296f",
+      "installedSha": "88847536162e725920fe5398730fefef6fe91ccdea6d64f8a68eb19c7c1f09e7"
+    },
+    "AGENTS.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "cd78a857fc3ebd92fe398b1ee5b9224d8d82e6f9fa46f6fe47ea91e4fc07d39b",
+      "installedSha": "4d00549f608fe13cf96b9fdb49ea58f7a8b014e08eba6e9bbede3eaa07ede6a6"
+    },
+    "CLAUDE.md": {
+      "kind": "wired",
+      "layer": "core",
+      "kitSha": "d8f163ef13a250e74883e7c7d862602a5d47f59dd2410741e980686997bfd07f",
+      "installedSha": "2704989e0c2e31bc691eb01f96dba7e7ee44fa1e87c1d338066929129ab0c123"
+    },
+    "CHANGELOG.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "d05689b29bc67dd537502220fe1774f52f5a2603732d5f9d83f5ba66401da820",
+      "installedSha": "4bcea4f9843a9174221f394a763881a4c1ec84e9af8a1bc1eb13ff42cfb28a83"
+    },
+    "SCAFFOLD-README-SECTION.md": {
+      "kind": "snippet",
+      "layer": "core",
+      "kitSha": "e919827aad689d1daa262d6554833ef25302ab1bc1be4b64735908b1caec8e66",
+      "installedSha": "19adb640175baa7aa898599eefa1f30207112ca6de9636757fe7da317c7b869e"
+    },
+    ".cursor/rules/intenso-cafe-architecture.mdc": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "f28216cb89e713e0c098004a5e9a624771fb9cc0b43469b7ad6e338e85451dca",
+      "installedSha": "fd463ef1bb1605bca47c8f35844b39d246c1be471414ca9d3019df6a0cb56811"
+    },
+    ".cursor/rules/context-maintenance.mdc": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "a947f6dad461abdfd0b80f40785ea7477ac11913b9dbd649f4d980fc02a734d4",
+      "installedSha": "a947f6dad461abdfd0b80f40785ea7477ac11913b9dbd649f4d980fc02a734d4"
+    },
+    ".cursor/rules/git-workflow.mdc": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "97eaa219e7e21343957a376e230bb5a867ef755d45b1a0c1eeb336df933fe190",
+      "installedSha": "97eaa219e7e21343957a376e230bb5a867ef755d45b1a0c1eeb336df933fe190"
+    },
+    ".cursor/rules/verify-then-converge.mdc": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "82275f0d14515adb8fadc02d92c25ffb72e069074b4900365eba975bc6993ddc",
+      "installedSha": "82275f0d14515adb8fadc02d92c25ffb72e069074b4900365eba975bc6993ddc"
+    },
+    ".cursor/rules/code-review.mdc": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "031444bacdd5518e3f9d27394ffdea8219760e4962fd28219716d6d7ab737634",
+      "installedSha": "031444bacdd5518e3f9d27394ffdea8219760e4962fd28219716d6d7ab737634"
+    },
+    ".cursor/rules/core-workflow.mdc": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "98b6f15874df601b83ad54cd0c77dd53c8d6a4880197d9523b3ffb90d557cef8",
+      "installedSha": "98b6f15874df601b83ad54cd0c77dd53c8d6a4880197d9523b3ffb90d557cef8"
+    },
+    ".context/constraints.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "4b1c48463e8ded426b7571dcc1cd0b7a855d912b3b8c8487e4dcc89ec28699ce",
+      "installedSha": "4b1c48463e8ded426b7571dcc1cd0b7a855d912b3b8c8487e4dcc89ec28699ce"
+    },
+    ".context/history.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "ffbb049412745dbc88968c22e0ba3830c3a4f3840463ed8074af71233c4e3bd5",
+      "installedSha": "ffbb049412745dbc88968c22e0ba3830c3a4f3840463ed8074af71233c4e3bd5"
+    },
+    ".context/last_reviewed.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "1904a52e95d5307812ded6b768575bb0cc19de9bdf9bdedf7eede6a61c1afbd2",
+      "installedSha": "1904a52e95d5307812ded6b768575bb0cc19de9bdf9bdedf7eede6a61c1afbd2"
+    },
+    ".context/vision/project-vision.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "310b81fd31ba6d36b7b883a714a1a46486263152ed98d7f08ebb677425298b09",
+      "installedSha": "310b81fd31ba6d36b7b883a714a1a46486263152ed98d7f08ebb677425298b09"
+    },
+    ".context/decisions/README.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "418e95c6c51fae1e1f06fdcce23798f7aca240b13879b8545d50e13e96a10ef5",
+      "installedSha": "418e95c6c51fae1e1f06fdcce23798f7aca240b13879b8545d50e13e96a10ef5"
+    },
+    ".context/decisions/0000-template.md": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "dd3ff20ba8048c8d00e576afb922cb13a9a711f631fae6da3fb1888c384554df",
+      "installedSha": "dd3ff20ba8048c8d00e576afb922cb13a9a711f631fae6da3fb1888c384554df"
+    },
+    ".context/patterns/README.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "9d600c59e09f231bc222310e174f1633f079f77ee185a3fd2cbc5ea3228b2413",
+      "installedSha": "9d600c59e09f231bc222310e174f1633f079f77ee185a3fd2cbc5ea3228b2413"
+    },
+    ".context/patterns/verify-then-converge-core.md": {
+      "kind": "boilerplate",
+      "layer": "core",
+      "kitSha": "d3f4a97b1b3e59a959bb3ee1362477c59390a7b43540f14614b665ef868e4a9a",
+      "installedSha": "d3f4a97b1b3e59a959bb3ee1362477c59390a7b43540f14614b665ef868e4a9a"
+    },
+    ".context/patterns/verify-then-converge-playbook.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "2440db19922e59b10ed532fd7501e50f746887dc1f6f0a4965757efe18df8047",
+      "installedSha": "bf7a2cc68943cb7c1ffc59f1a68e3a229f9568c77bb30b203f6974d9afc27105"
+    },
+    ".context/agents/README.md": {
+      "kind": "instance",
+      "layer": "core",
+      "kitSha": "55860df6d5c3713dc418310ba5702bf13599af1b488b1f4eac30de7a1d1bc8cf",
+      "installedSha": "6f646adc2f3c1f8ebeadcb2bae9ae40c2b8648880f37a04dffbcfe851cc464b3"
+    },
+    "openspec/project.md": {
+      "kind": "instance",
+      "layer": "module:openspec",
+      "kitSha": "2e3909e19bb3082ca2ad025ce6694104f7c7d89227f51deefc282f2f2c0dcf0b",
+      "installedSha": "70d252a6f8be6d3bb1ff56e80aac99e39db076169181877d2f6b5af8a25e531d"
+    },
+    ".context/agents/openspec-workflow.md": {
+      "kind": "boilerplate",
+      "layer": "module:openspec",
+      "kitSha": "dd6f77c9fac86d81e360de9a1216edd885d2e1a40245bc4f46b95c4f16c9dc66",
+      "installedSha": "dd6f77c9fac86d81e360de9a1216edd885d2e1a40245bc4f46b95c4f16c9dc66"
+    },
+    ".cursor/commands/opsx-apply.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "3158fdc409ecc00cc2e16e0a683546984b87db793e63f6ac22936c773537c8f2",
+      "installedSha": "3158fdc409ecc00cc2e16e0a683546984b87db793e63f6ac22936c773537c8f2"
+    },
+    ".cursor/commands/opsx-archive.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "70bc862eacf381b65f40091c2de6dbe2bf03df6da2669bb94ff41fa8c9583fc5",
+      "installedSha": "70bc862eacf381b65f40091c2de6dbe2bf03df6da2669bb94ff41fa8c9583fc5"
+    },
+    ".cursor/commands/opsx-explore.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "1dd713e92f49cdaf9354689484f95430e98eb69c4bb51c9d80eafecebf9f75a0",
+      "installedSha": "1dd713e92f49cdaf9354689484f95430e98eb69c4bb51c9d80eafecebf9f75a0"
+    },
+    ".cursor/commands/opsx-propose.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "a2c2b0636f42cf37d786eba817c77893bb4d6c62753b98ee1f4a32ff2d3f3b16",
+      "installedSha": "a2c2b0636f42cf37d786eba817c77893bb4d6c62753b98ee1f4a32ff2d3f3b16"
+    },
+    ".cursor/commands/opsx-sync.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "e41f5b2ff4002cfd9c572e2ad2446d0ff2c3d284c6ebc7e911d479c29f9c9dca",
+      "installedSha": "e41f5b2ff4002cfd9c572e2ad2446d0ff2c3d284c6ebc7e911d479c29f9c9dca"
+    },
+    ".cursor/skills/openspec-apply-change/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "da3d97f3ea482cca969981a2079ce7f906ccb4a892728f07bf72f354035d951a",
+      "installedSha": "da3d97f3ea482cca969981a2079ce7f906ccb4a892728f07bf72f354035d951a"
+    },
+    ".cursor/skills/openspec-archive-change/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "0526054ec891a8a0c0cd0e19a285f285aa111112f2480a3ab365f9bba18a2b9c",
+      "installedSha": "0526054ec891a8a0c0cd0e19a285f285aa111112f2480a3ab365f9bba18a2b9c"
+    },
+    ".cursor/skills/openspec-explore/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "fb359559d93095c81a57760c7739ffbd6d618a03d1810503515f8ae2b5054cd0",
+      "installedSha": "fb359559d93095c81a57760c7739ffbd6d618a03d1810503515f8ae2b5054cd0"
+    },
+    ".cursor/skills/openspec-propose/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "ead4a7b7077ff08607b883ce045b31de3d78189432846c58ae80675eeac5033b",
+      "installedSha": "ead4a7b7077ff08607b883ce045b31de3d78189432846c58ae80675eeac5033b"
+    },
+    ".cursor/skills/openspec-sync-specs/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "9c74dad096467f982806ccf33e213f459890e0b79af1f69f6e9f1e790bb2fccf",
+      "installedSha": "9c74dad096467f982806ccf33e213f459890e0b79af1f69f6e9f1e790bb2fccf"
+    },
+    ".claude/commands/opsx/apply.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "824f65a458d4fcbb9905c2bc7bc10b26c6cf3f22119667853613c85454bde1de",
+      "installedSha": "824f65a458d4fcbb9905c2bc7bc10b26c6cf3f22119667853613c85454bde1de"
+    },
+    ".claude/commands/opsx/archive.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "dde923b60de4ee944d19cf84fee9644e831d8219ee6f322b22241c0dba508743",
+      "installedSha": "dde923b60de4ee944d19cf84fee9644e831d8219ee6f322b22241c0dba508743"
+    },
+    ".claude/commands/opsx/explore.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "7a6ffcd95a55771469f1c4278e144c3eb2d65390b724b7bec590ceb3c914d7c2",
+      "installedSha": "7a6ffcd95a55771469f1c4278e144c3eb2d65390b724b7bec590ceb3c914d7c2"
+    },
+    ".claude/commands/opsx/propose.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "6d221ed9ed118af056e9d8a4af16bf536fd0d214997ca979e5bf1d3f02b2c441",
+      "installedSha": "6d221ed9ed118af056e9d8a4af16bf536fd0d214997ca979e5bf1d3f02b2c441"
+    },
+    ".claude/commands/opsx/sync.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "e97847e845c8b7d4a4f010db3aa59eb387b231507947f39da32e40b52a5159f6",
+      "installedSha": "e97847e845c8b7d4a4f010db3aa59eb387b231507947f39da32e40b52a5159f6"
+    },
+    ".claude/skills/openspec-apply-change/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "da3d97f3ea482cca969981a2079ce7f906ccb4a892728f07bf72f354035d951a",
+      "installedSha": "da3d97f3ea482cca969981a2079ce7f906ccb4a892728f07bf72f354035d951a"
+    },
+    ".claude/skills/openspec-archive-change/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "0526054ec891a8a0c0cd0e19a285f285aa111112f2480a3ab365f9bba18a2b9c",
+      "installedSha": "0526054ec891a8a0c0cd0e19a285f285aa111112f2480a3ab365f9bba18a2b9c"
+    },
+    ".claude/skills/openspec-explore/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "fb359559d93095c81a57760c7739ffbd6d618a03d1810503515f8ae2b5054cd0",
+      "installedSha": "fb359559d93095c81a57760c7739ffbd6d618a03d1810503515f8ae2b5054cd0"
+    },
+    ".claude/skills/openspec-propose/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "ead4a7b7077ff08607b883ce045b31de3d78189432846c58ae80675eeac5033b",
+      "installedSha": "ead4a7b7077ff08607b883ce045b31de3d78189432846c58ae80675eeac5033b"
+    },
+    ".claude/skills/openspec-sync-specs/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "9c74dad096467f982806ccf33e213f459890e0b79af1f69f6e9f1e790bb2fccf",
+      "installedSha": "9c74dad096467f982806ccf33e213f459890e0b79af1f69f6e9f1e790bb2fccf"
+    },
+    ".codex/skills/openspec-apply-change/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "da3d97f3ea482cca969981a2079ce7f906ccb4a892728f07bf72f354035d951a",
+      "installedSha": "da3d97f3ea482cca969981a2079ce7f906ccb4a892728f07bf72f354035d951a"
+    },
+    ".codex/skills/openspec-archive-change/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "0526054ec891a8a0c0cd0e19a285f285aa111112f2480a3ab365f9bba18a2b9c",
+      "installedSha": "0526054ec891a8a0c0cd0e19a285f285aa111112f2480a3ab365f9bba18a2b9c"
+    },
+    ".codex/skills/openspec-explore/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "fb359559d93095c81a57760c7739ffbd6d618a03d1810503515f8ae2b5054cd0",
+      "installedSha": "fb359559d93095c81a57760c7739ffbd6d618a03d1810503515f8ae2b5054cd0"
+    },
+    ".codex/skills/openspec-propose/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "ead4a7b7077ff08607b883ce045b31de3d78189432846c58ae80675eeac5033b",
+      "installedSha": "ead4a7b7077ff08607b883ce045b31de3d78189432846c58ae80675eeac5033b"
+    },
+    ".codex/skills/openspec-sync-specs/SKILL.md": {
+      "kind": "boilerplate",
+      "layer": null,
+      "kitSha": "9c74dad096467f982806ccf33e213f459890e0b79af1f69f6e9f1e790bb2fccf",
+      "installedSha": "9c74dad096467f982806ccf33e213f459890e0b79af1f69f6e9f1e790bb2fccf"
+    }
+  }
+}

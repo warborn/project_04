@@ -1,0 +1,30 @@
+---
+description: Git workflow for Intenso Café — base branch, commit convention, PR expectations, and how to handle AI reviewer comments. Always on.
+globs:
+alwaysApply: true
+---
+
+# Git Workflow (Intenso Café)
+
+## Base branch
+
+- The base branch for all work is **`feat/bitacora-ventas`**. Branch from `feat/bitacora-ventas` and open PRs **against `feat/bitacora-ventas`**.
+- Suggested branch naming: `<type>/<short-slug>` (e.g. `feat/group-invite`, `fix/blank-screen`).
+
+## Commits
+
+- Commits use a **short subject that states the why**, in complete sentences. The first commit on this repo was prose, not Conventional Commits; do not invent a type prefix unless the user asks.
+- **Do not commit unless the user explicitly asks.** When asked, keep each commit scoped and buildable; never commit secrets or `.env*` (only `*.example`).
+- If the team enforces verified commits, sign them; never pass `--no-gpg-sign`. If signing is unavailable in your environment, leave the changes for the human to commit.
+- **Never auto-bump the version inside a feature/fix commit.** Releasing is a separate, developer-triggered ritual.
+
+## Before opening a PR
+
+- Target **`feat/bitacora-ventas`**. Write a clear description: **what** changed and **why**, screenshots for UI, and any platform/flavor caveats.
+- If the work is release-relevant, add a concise bullet to `[Unreleased]` in [CHANGELOG.md](../../CHANGELOG.md) (don't cut a release).
+- Run the project's lint/build verification (see [core-workflow.mdc](core-workflow.mdc)) before requesting review.
+- After **substantial** work, emit the `## Context-Update Assessment` block — see [context-maintenance.mdc](context-maintenance.mdc).
+
+## Reviewer comments / the review loop
+
+After committing **substantial** work and before opening a PR, run the AI-review loop per the always-on [verify-then-converge.mdc](verify-then-converge.mdc) (depth: [the core doctrine](../../.context/patterns/verify-then-converge-core.md) + [this repo's playbook](../../.context/patterns/verify-then-converge-playbook.md)). When the user pastes CodeRabbit / Copilot review comments, that loop is the process and [code-review.mdc](code-review.mdc) is the per-finding triage format: verify each finding against the current code, give an Apply/Modify/Skip/Refute/Escalate verdict, and apply only the still-valid ones. The "do not commit unless the user explicitly asks" rule above applies to review passes too: commit a pass (tally in the subject) only when the user's request covers it — their ask to run the loop or attend the comments — and otherwise record the proposed pass commit (subject, tally, verdicts) without committing.

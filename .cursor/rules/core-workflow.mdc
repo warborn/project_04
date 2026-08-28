@@ -1,0 +1,47 @@
+---
+description: Core workflow for Intenso Café — toolchain, how to run/build/lint, and safety rules. Always on. (Stack packs replace this stub with stack-specific content.)
+globs:
+alwaysApply: true
+---
+
+# Core Workflow (Intenso Café)
+
+Two npm packages at the repo root: `frontend/` and `backend/`. Use **npm**, not yarn/pnpm. There is no Nx workspace and no root `package.json` scripts.
+
+## Toolchain
+
+- Node (see `backend/.env.example`; Node 20+ is fine)
+- npm
+- PostgreSQL 17 locally (`createdb` / `psql` / `dropdb` on PATH)
+- TypeScript via `tsx` (API) and Vite (UI)
+
+## Run / develop
+
+| Task | Command |
+|---|---|
+| Recreate db + seed | `cd backend && npm install && npm run db:reset` |
+| API | `cd backend && npm run dev` → http://localhost:3001 |
+| UI | `cd frontend && npm install && npm run dev` → http://localhost:5173 |
+| Typecheck UI | `cd frontend && npx tsc -b` |
+| Typecheck API | `cd backend && npx tsc --noEmit` |
+| Commit | Only when the user asks. See [git-workflow.mdc](git-workflow.mdc) |
+
+Copy `backend/.env.example` to `backend/.env` once. The Vite proxy forwards `/api` to `:3001`.
+
+## Verification
+
+**There is no automated test runner** (no Jest/Vitest/Playwright in package.json). Before calling work done:
+
+1. `npx tsc` in both packages if types changed.
+2. Hit `GET /api/health`, `/api/me`, and the orders/summary endpoints for the date range you touched.
+3. For UI: load `/`, expand a folio, confirm cancelled rows do not add to Ingresos.
+4. `ai-workflow-scaffold validate` if docs/rules changed.
+
+## Safety
+
+- **Never add or commit secrets** — `.env*`, keystores, tokens. Only `*.example` templates are tracked.
+- **Keep changes scoped**; avoid drive-by refactors unless required for the task.
+
+## Reference
+
+See [AGENTS.md](../../AGENTS.md) and [.context/agents/README.md](../../.context/agents/README.md) for the full command map and conventions.

@@ -1,0 +1,82 @@
+---
+description: Always-on architecture context for Intenso Café — the tight reminder set and a map to the canonical docs. A map, not a second copy of every feature.
+globs:
+alwaysApply: true
+---
+
+# Intenso Café Architecture Context
+
+## Entry Point
+
+**Start here**: read [ARCHITECTURE.md](../../ARCHITECTURE.md) for the complete system overview, file map, and documentation navigation. This rule is the always-on, tight reminder set — a **map, not a second copy** of every feature.
+
+## Quick Facts
+
+- **What**: Admin bitácora de órdenes (phase 1). Not a POS. Not the customer website.
+- **Platform**: Vite + React ↔ Express ↔ PostgreSQL 17
+- **Languages**: TypeScript; UI copy is Spanish, hardcoded (no i18n lib)
+- **Data**: SQL via `pg`; no ORM. Reports are queries, not stored summaries
+- **Auth**: Stub Karla (`STUB_STAFF_EMAIL`)
+- **Money**: `NUMERIC`; snapshot prices on `order_items`
+- **Ingresos**: completed orders only; never call it ganancia
+- **Timezone**: `America/Mexico_City`
+- **Tests**: none
+- **Owner**: not interviewed — user stories are hypotheses
+
+## Project Structure
+
+```text
+frontend/src/pages/SalesLogPage.tsx   only screen
+frontend/src/api/client.ts            HTTP
+backend/src/routes/                   GET orders + summary
+db/schema.sql                         tables and views
+.context/                             vision, ADRs, constraints, history
+```
+
+## Key Patterns
+
+- Facts vs reports, line items, payments table, snapshots — [ADR-0001](../../.context/decisions/0001-relational-sales-model.md)
+- OpenSpec for POS / inventory / auth — [openspec-workflow](../../.context/agents/openspec-workflow.md)
+
+## Critical Rules
+
+1. **Start from [ARCHITECTURE.md](../../ARCHITECTURE.md).** It is the canonical map; this rule and [AGENTS.md](../../AGENTS.md) must agree with it.
+2. **Do not invent shipped features.** WhatsApp cart, inventory UI, login, and gross margin are not in the app.
+3. **Ingresos ≠ profit.** Completed sales only. → [AGENTS.md](../../AGENTS.md)
+4. **NUMERIC + snapshots + no hard-delete of payments.** → [ADR-0001](../../.context/decisions/0001-relational-sales-model.md)
+5. **Secrets via env/config files**, never hardcoded; never commit `.env*` (only `*.example`).
+6. **Don't silently update docs.** After substantial work, emit a `## Context-Update Assessment` — see [context-maintenance.mdc](context-maintenance.mdc).
+7. **Non-trivial changes go through OpenSpec** before code.
+
+## Documentation
+
+This table is part of the triple-hub topology and is kept in sync by `ai-workflow-scaffold`.
+Do not hand-edit between the markers.
+
+<!-- aiscaffold:rules-table:start -->
+| Guidance | Rule | Always-on |
+|---|---|---|
+| Always-on architecture context | [`intenso-cafe-architecture.mdc`](intenso-cafe-architecture.mdc) | yes |
+| Context maintenance / doc orchestration | [`context-maintenance.mdc`](context-maintenance.mdc) | yes |
+| Core workflow | [`core-workflow.mdc`](core-workflow.mdc) | yes |
+| Git workflow | [`git-workflow.mdc`](git-workflow.mdc) | yes |
+| Verify-then-converge (AI-review loop) | [`verify-then-converge.mdc`](verify-then-converge.mdc) | yes |
+| Code review (repo overlay) | [`code-review.mdc`](code-review.mdc) | on-request |
+<!-- aiscaffold:rules-table:end -->
+
+| Engineering memory | Path |
+|---|---|
+| When / how to update docs | [context-maintenance.mdc](context-maintenance.mdc) |
+| System overview | [ARCHITECTURE.md](../../ARCHITECTURE.md) |
+| Agent guide (portable) | [AGENTS.md](../../AGENTS.md) |
+| Project vision | [.context/vision/project-vision.md](../../.context/vision/project-vision.md) |
+| Patterns | [.context/patterns/](../../.context/patterns/) |
+| Decisions / ADRs | [.context/decisions/](../../.context/decisions/) |
+| Constraints | [.context/constraints.md](../../.context/constraints.md) |
+| History | [.context/history.md](../../.context/history.md) |
+
+## When Working On...
+
+- Bitácora / reports → `SalesLogPage.tsx`, `routes/orders.ts`, `routes/sales.ts`
+- Schema → `db/schema.sql` + ADR-0001
+- POS, inventory, auth → OpenSpec first; see ARCHITECTURE “When working on…”

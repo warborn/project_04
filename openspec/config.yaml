@@ -1,0 +1,30 @@
+schema: spec-driven
+
+context: |
+  Intenso Café: admin sales panel for a neighborhood coffee shop (phase 1 = bitácora de órdenes, not a POS).
+  Stack: TypeScript, Vite+React, Express, PostgreSQL 17, npm, SQL via pg (no ORM).
+  Ingresos = completed orders only; never label as ganancia. Money is NUMERIC with line-item snapshots.
+  Auth is stubbed (Karla). No test runner. Owner not interviewed — user stories are hypotheses.
+  Canonical docs: ARCHITECTURE.md, AGENTS.md, ADR-0001 relational sales model.
+  Non-trivial changes (POS, inventory, auth, multi-location) must be OpenSpec proposals first.
+  Commits only when the user asks; subject states the why.
+
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+# Example:
+#   context: |
+#     Tech stack: TypeScript, React, Node.js
+#     We use conventional commits
+#     Domain: e-commerce platform
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
